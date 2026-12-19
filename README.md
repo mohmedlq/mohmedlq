@@ -4,7 +4,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:239120&height=220&section=header&text=Mohamed%20Issa&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%7C%20C%23%20%7C%20ASP.NET%20Core&descAlignY=58&descSize=17" width="100%" />
 
-**Building reliable software, from database architecture to user-facing applications.**
+**Backend-focused developer building practical applications and reliable software systems.**
 
 <br/>
 
@@ -24,13 +24,21 @@
 
 ## About Me
 
-I'm a software developer focused on building complete applications and understanding the engineering behind them.
+I'm a software developer focused on backend engineering, application architecture, and building complete software products.
 
 My primary stack is **C# and ASP.NET Core**, with experience developing full-stack applications using React and TypeScript.
 
-I'm particularly interested in software architecture, database engineering, performance optimization, and system design.
+I have worked on real-world educational applications, covering the engineering process from database design and backend development to frontend integration and deployment.
 
-I enjoy solving engineering problems, designing maintainable systems, and turning ideas into practical software.
+My main engineering interests include:
+
+- Backend architecture and API design.
+- Relational database modeling and query optimization.
+- Application performance and scalability.
+- Maintainable codebases and separation of concerns.
+- Building practical software that solves real problems.
+
+I value understanding the engineering behind a system, not just making it work.
 
 ## Tech Stack
 
@@ -66,133 +74,252 @@ I enjoy solving engineering problems, designing maintainable systems, and turnin
 
 **Engineering Practices**
 
-`OOP` · `SOLID` · `Clean Architecture` · `Dependency Injection` · `REST APIs` · `Middleware` · `LINQ` · `Async/Await` · `Pagination` · `Projection` · `Caching` · `Database Design`
+`OOP` · `SOLID` · `Clean Architecture` · `Dependency Injection` · `REST APIs` · `Middleware` · `LINQ` · `Async/Await` · `Pagination` · `DTO Projections` · `Caching` · `Database Design` · `Query Optimization`
 
 ---
 
 # Featured Projects
 
-## 01. Nashat | نشاط
+## 01. Mowathib | مواظب
+
+**Full-Stack School Attendance Management System**
+
+<a href="https://mowathib.mohmedisa630.workers.dev">
+<img src="https://img.shields.io/badge/Live_Application-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" />
+</a>
+
+Mowathib is a school attendance and administrative management system designed to digitize traditional attendance procedures and centralize school operations.
+
+The platform provides administrators and authorized school staff with dedicated workflows for managing students, attendance, classes, and academic periods.
+
+### Core Features
+
+- Student and enrollment management.
+- Daily and weekly attendance tracking.
+- Attendance matrix and absence monitoring.
+- Role-based access control.
+- Dedicated workflows for administrators, attendance clerks, and student representatives.
+- Class and section assignments.
+- Academic year and week management.
+- Student attendance history.
+- Student notes with positive, negative, and custom categories.
+- Daily, weekly, and monthly reporting.
+- Excel report generation.
+- Parent absence-notification workflows.
+- Student card request management.
+- School-scoped data organization.
+
+### System Architecture
+
+```text
+┌────────────────────────────────────┐
+│           React Frontend           │
+│                                    │
+│  React · TypeScript                │
+│  TanStack Query                    │
+│  React Router · Tailwind CSS v4    │
+└─────────────────┬──────────────────┘
+                  │
+                  │ REST API
+                  ▼
+┌────────────────────────────────────┐
+│          ASP.NET Core 9            │
+│                                    │
+│  API Layer                         │
+│  Application Layer                 │
+│  Domain Layer                      │
+│  Infrastructure Layer              │
+│                                    │
+│  Entity Framework Core             │
+│  Dependency Injection               │
+│  Middleware · IMemoryCache         │
+└─────────────────┬──────────────────┘
+                  │
+                  ▼
+┌────────────────────────────────────┐
+│          PostgreSQL                │
+│                                    │
+│  Supabase · Npgsql                 │
+└────────────────────────────────────┘
+```
+
+### Engineering Highlights
+
+**1. Clean Architecture**
+
+Organized the backend into separate Domain, Application, Infrastructure, and API layers to improve separation of concerns and maintainability.
+
+**2. Database Engineering**
+
+Designed and implemented a relational data model using PostgreSQL, Entity Framework Core, and Npgsql.
+
+**3. Performance Optimization**
+
+Addressed large attendance queries by introducing pagination and DTO projections, reducing unnecessary entity loading and data transfer.
+
+**4. Caching**
+
+Implemented backend caching with `IMemoryCache`, using different expiration strategies according to data volatility.
+
+**5. Access Control**
+
+Implemented role-based and assignment-based access control for administrators, attendance clerks, and representatives.
+
+**6. Frontend Server-State Management**
+
+Used TanStack Query to manage API data fetching, caching, synchronization, and loading states.
+
+**7. Error Handling**
+
+Implemented centralized exception handling through backend middleware.
+
+**8. Independent Deployment**
+
+Maintained independently deployed frontend and backend applications.
+
+### Technology
+
+**Backend:** `C#` · `ASP.NET Core 9` · `EF Core` · `PostgreSQL` · `Npgsql` · `Clean Architecture` · `IMemoryCache`
+
+**Frontend:** `React` · `TypeScript` · `Vite` · `Tailwind CSS v4` · `TanStack Query` · `React Router` · `ExcelJS`
+
+**Infrastructure:** `Supabase` · `Cloudflare Workers` · `Somee`
+
+<sub>The frontend is publicly accessible. The backend and frontend source repositories are private.</sub>
+
+---
+
+## 02. Nashat | نشاط
 
 **AI-Powered School Activity Management Platform**
 
-[![Live Application](https://img.shields.io/badge/Live_Application-239120?style=for-the-badge&logo=vercel&logoColor=white)](https://nashat-seven.vercel.app)
-![Users](https://img.shields.io/badge/3,500%2B_Users-0F172A?style=for-the-badge)
+<a href="https://nashat-seven.vercel.app">
+<img src="https://img.shields.io/badge/Live_Application-239120?style=for-the-badge&logo=vercel&logoColor=white" />
+</a>
 
-Nashat is an AI-powered educational platform that helps school activity leaders create, manage, and document school activities and broadcasts.
+![Users](https://img.shields.io/badge/3,500%2B_Reported_Users-0F172A?style=for-the-badge)
 
-What started as an idea evolved into a live application used in real educational environments.
+Nashat is an AI-powered educational platform that helps school activity leaders create, organize, and document school activities and broadcasts.
 
-**Key Features**
+The platform transforms activity preparation and documentation into a more structured process through AI-assisted content generation and document creation.
+
+### Core Features
 
 - AI-powered generation of school activity reports and broadcasts.
 - Arabic-first interface with full RTL support.
-- Structured AI responses with editable content.
+- Structured AI-generated responses.
+- Editable generated content.
 - Multiple document layouts and themes.
 - PDF generation, printing, and sharing.
 - Activity planning and documentation.
 - Evidence-image management.
 - Backend-mediated AI integration.
 
-**AI Processing Workflow**
+### AI Processing Workflow
 
 ```text
-User Input
-    |
-    v
-ASP.NET Core API
-    |
-    v
-AI Integration
-    |
-    v
-Structured JSON
-    |
-    v
-Editable Content
-    |
-    v
-PDF / Printing / Sharing
+       User Input
+            │
+            ▼
+    ASP.NET Core API
+            │
+            ▼
+      AI Integration
+            │
+            ▼
+     Structured JSON
+            │
+            ▼
+    Editable Content
+            │
+            ▼
+   PDF / Printing / Sharing
 ```
 
-**Technology**
+### Engineering Highlights
 
-`React` · `TypeScript` · `ASP.NET Core` · `Generative AI` · `Gemini` · `Groq` · `Tailwind CSS`
+- Integrated AI functionality through a backend API instead of exposing provider credentials directly in the frontend.
+- Designed structured AI responses to support predictable frontend rendering.
+- Built an Arabic-first interface with RTL support.
+- Integrated content editing and document-generation workflows.
+- Developed a practical application for a real educational use case.
+
+### Technology
+
+`React` · `TypeScript` · `ASP.NET Core` · `Generative AI` · `Gemini` · `Groq` · `Tailwind CSS` · `Vercel`
 
 ---
 
-## 02. Mowathib | مواظب
+## 03. Nisbati | نسبتي
 
-**Full-Stack School Attendance Management System**
+**Saudi School Grade Calculator**
 
-[![Live Application](https://img.shields.io/badge/Live_Application-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)](https://mowathib.mohmedisa630.workers.dev)
+Nisbati is an educational platform designed to help students calculate, understand, and track their academic grades.
 
-Mowathib is a comprehensive school attendance management system designed to digitize traditional attendance procedures and centralize administrative operations.
+It provides a straightforward interface for entering school grades and calculating academic averages across different educational stages in Saudi Arabia.
 
-It provides school administrators and authorized staff with a unified platform for managing students, classes, attendance records, and academic periods.
+The platform focuses on making grade calculations easier to understand while giving students a clearer picture of their academic performance.
 
-**Core Features**
+### MVP Features
 
-- Student and enrollment management.
-- Daily and weekly attendance tracking.
-- Attendance matrix and absence monitoring.
-- Role-based access control.
-- Dedicated workflows for administrators, attendance clerks, and representatives.
-- Class and section assignments.
-- Academic year and week management.
-- Daily, weekly, and monthly reports.
-- Excel report generation.
-- Parent absence notifications through WhatsApp workflows.
-- Student card request management.
-- Multi-school data organization.
+- Support for primary, middle, and high school students.
+- Grade entry organized by academic stage and term.
+- Subject-based grade management, supporting up to 12 subjects.
+- Automatic calculation of academic averages and percentages.
+- High-school general percentage calculation.
+- Dedicated interfaces for entering and reviewing grades.
+- Browser-based data persistence using `localStorage`.
 
-**System Architecture**
+### The "كم أحتاج؟" Feature
+
+**Academic Goal Calculator — Planned Extension**
+
+"كم أحتاج؟" (How Much Do I Need?) is an additional feature intended to help students understand what grades they need to achieve a specific academic target.
+
+The student selects a desired target, and the feature uses their existing grades and the applicable grading structure to estimate the marks required in the remaining academic components.
+
+For example, a student who wants to reach a particular overall percentage can use the calculator to understand the performance needed in their remaining terms or subjects.
+
+The goal is to turn grade calculation into a more useful academic planning tool.
+
+<sub>This is a planned extension beyond the current MVP, not a claim that the complete feature is already implemented.</sub>
+
+### Application Structure
 
 ```text
-┌──────────────────────────────┐
-│        React Frontend        │
-│                              │
-│  React · TypeScript          │
-│  TanStack Query              │
-│  Tailwind CSS v4             │
-└──────────────┬───────────────┘
-               │ REST API
-               ▼
-┌──────────────────────────────┐
-│       ASP.NET Core 9         │
-│                              │
-│  Clean Architecture          │
-│  Application Services        │
-│  Entity Framework Core       │
-└──────────────┬───────────────┘
-               │
-               ▼
-┌──────────────────────────────┐
-│          PostgreSQL          │
-└──────────────────────────────┘
+       Student
+          │
+          ▼
+    Grade Entry UI
+          │
+          ▼
+   Calculation Logic
+          │
+          ├──────────────┐
+          ▼              ▼
+   Academic Results   localStorage
+          │
+          ▼
+    Results Display
 ```
 
-**Engineering Highlights**
+### Technical Scope
 
-- Clean Architecture with separate Domain, Application, Infrastructure, and API layers.
-- Relational database design using PostgreSQL.
-- Entity Framework Core and Npgsql.
-- School-level data isolation.
-- Role-based and assignment-based access control.
-- Pagination for large attendance datasets.
-- DTO projections to minimize unnecessary data retrieval.
-- Query optimization and reduced entity loading.
-- Backend caching using `IMemoryCache`.
-- Frontend server-state management with TanStack Query.
-- Independent frontend and backend deployments.
+Nisbati currently follows a frontend-only MVP approach.
 
-**Technology**
+- No backend API.
+- No remote database.
+- No user authentication.
+- Grade information is stored in the browser using `localStorage`.
+- Data is browser-specific and is not automatically synchronized between devices.
 
-Backend: `C#` · `ASP.NET Core 9` · `EF Core` · `PostgreSQL` · `Npgsql` · `Clean Architecture` · `IMemoryCache`
+### Project Goals
 
-Frontend: `React` · `TypeScript` · `Vite` · `Tailwind CSS v4` · `TanStack Query` · `React Router` · `ExcelJS`
-
-<sub>Note: Both frontend and backend source code are maintained in private repositories.</sub>
+- Simplify academic grade calculations.
+- Support different school stages and grading structures.
+- Present academic results clearly.
+- Help students make more informed academic plans.
+- Provide a foundation for future educational features.
 
 ---
 
@@ -200,22 +327,28 @@ Frontend: `React` · `TypeScript` · `Vite` · `Tailwind CSS v4` · `TanStack Qu
 
 | Area | Focus |
 |:---|:---|
-| Backend Engineering | API design, business logic, middleware, DI |
+| Backend Engineering | API design, business logic, middleware, dependency injection |
 | Software Architecture | Clean Architecture, SOLID, separation of concerns |
 | Database Engineering | Relational modeling, SQL, indexing, query optimization |
 | Performance Engineering | Pagination, projections, caching |
-| System Design | Scalability, maintainability, system boundaries |
+| System Design | Scalability, maintainability, architectural trade-offs |
 | Full-Stack Development | React, TypeScript, API integration |
 
-## What's Next?
+## Current Focus
 
-Continuously improving my software engineering skills, with a growing focus on advanced backend engineering, distributed systems, and large-scale system design.
+Continuously improving my software engineering skills, with particular interest in:
+
+- Advanced ASP.NET Core development.
+- Database performance and advanced SQL.
+- Software architecture and system design.
+- Backend testing and application reliability.
+- Distributed systems and scalable applications.
 
 ---
 
 ## Let's Connect
 
-I'm always interested in connecting with developers, collaborating on interesting projects, and exploring new engineering challenges.
+I'm interested in connecting with developers, collaborating on meaningful projects, and exploring new engineering challenges.
 
 <div align="center">
 
@@ -223,15 +356,17 @@ I'm always interested in connecting with developers, collaborating on interestin
 <img src="https://img.shields.io/badge/GitHub-mohmedlq-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 <br/>
+
 <a href="https://www.linkedin.com/in/mohamed-ibrahim-issa-86b960372">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+<br/>
 
 <a href="mailto:Mohmedisa630@gmail.com">
 <img src="https://img.shields.io/badge/Email-Mohmedisa630%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
-<br /><br />
+<br/><br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:239120,100:0F172A&height=110&section=footer" width="100%" />
 
